@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Price Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Crypto Price Tracking</h1>
+            <div class="controls">
+                <button id="refreshBtn" class="btn">Refresh</button>
+                <button id="notifyBtn" class="btn">Enable Notifications</button>
+            </div>
+        </header>
+
+        <main>
+            <section id="grid" class="grid">
+
+            </section>
+
+            <section class="alert-box">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <strong>Active Alerts</strong>
+                    <button id="classAlerts" class="btn"> Clear all</button>
+                </div>
+                <div id="alertList" style="margin-top: 8px;"></div>
+            </section>
+        </main>
+        <footer style="margin-top: 18px;" class="small">Data from CoinGecko . Updates Every 30s Built with HTML, CSS and JavaScript</footer>
+    </div>
+</body>
+</html>

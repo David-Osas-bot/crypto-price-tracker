@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Crypto Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f9f9f9;
+        }
+
+        .controls {
+            margin-bottom: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .coin-img img {
+            border-radius: 50%;
+        }
+
+        .price {
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        .change {
+            font-size: 0.9em;
+        }
+
+        .positive {
+            color: green;
+        }
+
+        .negative {
+            color: red;
+        }
+
+        .small {
+            font-size: 0.8em;
+            color: #555;
+        }
+
+        #alertList .alert-item {
+            background: #eee;
+            padding: 8px;
+            margin-top: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 5px;
+        }
+
+        .btn {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🚀 Crypto Tracker</h1>
+    <div class="controls">
+        <button id="refreshBtn" class="btn">Refresh</button>
+        <button id="notifyBtn" class="btn">Enable Notification</button>
+        <button id="clearAlerts" class="btn">Clear Alerts</button>
+    </div>
+
+    <div id="grid"></div>
+
+    <h2>Price Alerts</h2>
+    <div id="alertList"></div>
+
+    <script src="script2.js"></script>
+</body>
+
+</html>
